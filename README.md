@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:7f5af0&height=210&section=header&text=Sanchita%20Jain&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20%26%20Data%20Science%20%7C%20ML%20%C3%97%20Security&descAlignY=58&descSize=18" width="100%" alt="Sanchita Jain header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:7f5af0&height=210&section=header&text=Sanchita%20Jain&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20%26%20Data%20Science%20%7C%20ML%20%C3%97%20Security&descAlignY=58&descSize=18" width="100%" alt="Sanchita Jain" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=7F5AF0&center=true&vCenter=true&width=600&lines=Building+ML+and+security+tools;Computer+vision+with+MediaPipe;Published+researcher;Always+learning+something+new" alt="Typing animation" />
 
